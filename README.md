@@ -61,7 +61,7 @@ if you’re manually storing the DLCPack, structure your DLC folder like this:
 - [patchday] is the title updates to the game
 
 DLC/
-├── BE.exe (GTA5_BE.exe for Legacy/GTA5_Enhanced.exe for Enhanced)
+├── BE.exe (GTA5_BE.exe for Legacy, GTA5_Enhanced.exe for Enhanced)
 ├── BattlEye/
 ├── mpairraces
 ├── mpbiker
