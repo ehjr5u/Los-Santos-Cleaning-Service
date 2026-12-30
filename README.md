@@ -31,7 +31,7 @@
 1. Download LSCS.py
 2. If needed, visit my archive to download a copy of the DLCPack.
 3. place LSCS.py inside your GTA V game folder (The script will check if it’s inside).
-4. through CMD or Terminal, type `python/python3 LSCS.py` , or click on the script file
+4. through CMD or Terminal, type `python3 LSCS.py` , or click on the script file
 
 ## Steps - Debloating
 
@@ -79,7 +79,7 @@ DLC/
 
 ### Running the script
 
-1. Prepare your backup folder by placing your GTAV_BE.exe/GTA5_Enhanced.exe,  and the BatllEye file with the rest of your dlcpacks, and rename the whole folder to ‘DLC’. (If your DLC folder is a zip, don’t worry! The script will also unzip it if it detects it and clean up on your request)
+1. Prepare your backup folder by placing your GTAV_BE.exe/GTA5_Enhanced.exe, and the BatllEye file with the rest of your dlcpacks, and rename the whole folder to ‘DLC’.
 2. Start the script, and select `2` in the main menu.
 3. Place your DLC folder in the your game’s directory, and press enter. (If the script fails to recognise you folder, it will cycle loop so you can try again)
 4. After accepting, it will first drag BattlEye out of the folder, and the remaining files inside get place into the dlcpacks folder
