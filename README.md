@@ -95,4 +95,4 @@ I may have no plans to update this script When I post this as I don't want to sp
 
 [marsmiaMIA/GTA5-Debloat-tool-V2](https://github.com/marsmiaMIA/GTA5-Debloat-tool-V2) - Inspiring to code this project in Python
 
-[TonicGaro/GTA5-Debloat](https://github.com/TonicGaro/GTA5-Debloat)- Creating the original project
+[TonicGaro/GTA5-Debloat](https://github.com/TonicGaro/GTA5-Debloat) - Creating the original project
