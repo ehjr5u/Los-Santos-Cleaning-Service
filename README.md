@@ -8,7 +8,7 @@
 - **Automatic Version Recognition** - This script can detect if you’re running on Legacy, or Enhanced editions of GTA V. No need to randomly guess.
 - **Restore Your Instance** - You can keep a local backup, or get a copy of the DLCPack from my Internet Archive page.
 - **Dry-run Support** - This mode places all non-essential files and folders into a separate folder. If things go wrong, you can easily revert it without downloading an entire archive.
-- **More Future Proofing** - Keeping the ‘patchday’ DLCs (basically updates the ) as they reduce the amount of bugs in the game. Although it can take a *bit* more storage, it’s honestly worth it.
+- **More Future Proofing** - Keeps the ‘patchday’ DLCs (basically fixes for the game) as they reduce the amount of bugs in the game. Although it can take a *bit* more storage, it’s honestly worth it.
 - **Open Source** - Anyone can modify it, fork it, or do anything with it, all under the GNU GPLv3 license. I made this with love, I don’t want to get it crushed by someone else’s proprietary code.
 
 ## Why?
