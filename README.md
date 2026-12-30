@@ -29,9 +29,8 @@
 ## Getting started
 
 1. Download LSCS.py
-2. If needed, visit my archive to download a copy of the DLCPack.
-3. place LSCS.py inside your GTA V game folder (The script will check if it’s inside).
-4. through CMD or Terminal, type `python3 LSCS.py` , or click on the script file
+2. place LSCS.py inside your GTA V game folder (The script will check if it’s inside).
+3. through CMD or Terminal, type `python3 LSCS.py` , or click on the script file
 
 ## Steps - Debloating
 
