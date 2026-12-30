@@ -56,9 +56,10 @@
 if you’re manually storing the DLCPack, structure your DLC folder like this:
 
 ```
-The required DLCs will be shown along with the BE.exe
-[The rest of the DLCS] repressents the non-essential DLCs
-[patchday] is the title updates to the game
+- The required DLCs will be shown along with the BE.exe
+- [The rest of the DLCS] repressents the non-essential DLCs
+- [patchday] is the title updates to the game
+
 DLC/
 ├── BE.exe (GTA5_BE.exe for Legacy/GTA5_Enhanced.exe for Enhanced)
 ├── BattlEye/
