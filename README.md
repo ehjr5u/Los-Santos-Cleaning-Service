@@ -1,6 +1,6 @@
 # Los Santos Cleaning Service - The Ultimate GTA V Debloater
 
-“- We’ll clean your house full of random and useless s\*\*t all for free!\*”
+“We’ll clean your house full of random and useless s\*\*t all for free!\*”
 
 ## Features:
 
