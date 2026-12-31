@@ -1,3 +1,11 @@
+<!-- TOC --><a name="los-santos-cleaning-service-the-ultimate-gta-v-debloater"></a>
+# Los Santos Cleaning Service - The Ultimate GTA V Debloater
+
+> “We’ll clean your house full of random and useless s\*\*t all for free!”
+
+> [!NOTE]
+> The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
+
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
 
 - [Los Santos Cleaning Service - The Ultimate GTA V Debloater](#los-santos-cleaning-service-the-ultimate-gta-v-debloater)
@@ -16,13 +24,6 @@
 
 <!-- TOC end -->
 
-<!-- TOC --><a name="los-santos-cleaning-service-the-ultimate-gta-v-debloater"></a>
-# Los Santos Cleaning Service - The Ultimate GTA V Debloater
-
-> “We’ll clean your house full of random and useless s\*\*t all for free!”
-
-> [!NOTE]
-> The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
 
 <!-- TOC --><a name="features"></a>
 ## Features:
