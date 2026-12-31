@@ -43,11 +43,9 @@
 ## Requirements:
 
 - GTA V (Legacy or Enhanced)
-- Python (Python 3 or latest, recommended to run as $PATH with CMD/Terminal)
+- Python (Python 3 or latest. Recommended to run as $PATH with CMD/Terminal)
 - Some terminal knowledge
 - (If needed for restoring) Backup folder
-
-## 
 
 <!-- TOC --><a name="getting-started"></a>
 ## Getting started
@@ -73,7 +71,7 @@
 
 1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
 2. Start GTA V and see if you can get into Story Mode
-3. If you noticed any problems with the game, 
+3. If you noticed any problems with the game, refer below.
 
 <!-- TOC --><a name="steps-restoring"></a>
 ## Steps - Restoring
