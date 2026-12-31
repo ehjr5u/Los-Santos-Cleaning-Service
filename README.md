@@ -71,7 +71,7 @@
 <!-- TOC --><a name="dry-run"></a>
 ### Dry-Run
 
-1. Do the same thing on top, but type `safe` to put all files into the `DLC` folder.
+1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
 2. Start GTA V and see if you can get into Story Mode
 3. If you noticed any problems with the game, 
 
