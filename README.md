@@ -1,6 +1,6 @@
 # Los Santos Cleaning Service - The Ultimate GTA V Debloater
 
-> “We’ll clean your house full of random and useless s\*\*t all for free!”
+> We’ll clean your house full of random and useless s\*\*t all for free!\*
 
 > [!NOTE]
 > The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
@@ -22,10 +22,9 @@
 
 ## Requirements:
 
-- GTA V (Legacy or Enhanced)
-- Python (Python 3 or latest. Recommended to run as $PATH with CMD/Terminal)
-- Some terminal knowledge
-- (If needed for restoring) Backup folder
+- GTA V Legacy or Enhanced
+- Python 3 or latest. Recommended to run as $PATH with CMD/Terminal
+- Backup folder (If needed for restoring)
 
 ## Getting started
 
@@ -88,7 +87,7 @@ The Los Santos Cleaning Service is not associated with Rockstar Games.
 
 This script is intended to be used for debloating/restoring GTA V. You are on your own if you intend to use this outside the game, or lose critical files from running it. Always backup your game instance if you're concerned about data loss
 
-I may have no plans to update this script When I post this as I don't want to spend all my time on fixing. If you have any issues and you want to fix them, you are welcome to fork my repository to modify or improve my script. Just remember to follow GPLv3 rules.
+I may have no plans to update this script When I post this as I don't want to spend all my time on fixing this. If you have any issues, or you want to fix them, you are welcome to fork my repository to modify or improve my script. Just remember to follow GPLv3 rules.
 
 ## Credits
 
