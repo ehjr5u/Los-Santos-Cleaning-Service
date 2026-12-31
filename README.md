@@ -5,7 +5,7 @@
 Debloat your GTA V instance by removing any DLCs that are not required for Story Mode
 
 <!-- toc -->
-
+## Table of Contents
 - [Features](#features)
 - [Why?](#why)
 - [Requirements](#requirements)
