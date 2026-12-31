@@ -4,8 +4,6 @@
 > “We’ll clean your house full of random and useless s\*\*t all for free!”
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
-
-- [Los Santos Cleaning Service - The Ultimate GTA V Debloater](#los-santos-cleaning-service-the-ultimate-gta-v-debloater)
    * [Features:](#features)
    * [Why?](#why)
    * [Requirements:](#requirements)
