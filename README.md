@@ -2,10 +2,24 @@
 
 > We’ll clean your house full of random and useless s\*\*t all for free!\*
 
-> [!NOTE]
-> The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
+<!-- toc -->
 
-## Features:
+- [Features](#features)
+- [Why?](#why)
+- [Requirements](#requirements)
+- [Getting started](#getting-started)
+  - [Running the Debloater](#running-the-debloater)
+    - [Total Removal](#total-removal)
+    - [Dry-Run](#dry-run)
+  - [Running the Restorer](#running-the-restorer)
+    - [Storing a backup guide](#storing-a-backup-guide)
+    - [Running the script](#running-the-script)
+- [Disclaimers and future updates](#disclaimers-and-future-updates)
+- [Credits](#credits)
+
+<!-- /toc -->
+
+## Features
 
 - **Cross-Compatibility** - All written in Python. That means that it’s compatible with Windows, and Linux (and maybe any OS that can run GTA V and has Python. No guarantee if it works or not).
 - **Automatic Version Recognition** - This script can detect if you’re running on Legacy, or Enhanced editions of GTA V. No need to randomly guess.
@@ -14,13 +28,16 @@
 - **More Future Proofing** - Keeps the ‘patch’ DLCs (basically fixes for the game) as they reduce the amount of bugs. Although it can take a *bit* more storage, it’s honestly worth it.
 - **Open Source** - Anyone can modify it, fork it, or do anything with it, all under the GNU GPLv3 license. I made this with love, I don’t want to get it crushed by someone else’s proprietary code.
 
+> [!NOTE]
+> The Internet Archive dlcpacks backup are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
+
 ## Why?
 
 - People who don’t like to play Online, or only use singleplayer (such as modding)
 - Save storage space as it contributes to most of GTA V’s install size
 - BattlEye blocks Online content almost completely on Linux
 
-## Requirements:
+## Requirements
 
 - GTA V Legacy or Enhanced
 - Python 3 or latest. Recommended to run as $PATH with CMD/Terminal
@@ -45,7 +62,7 @@
 #### Dry-Run
 1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
 2. Start GTA V and see if you can get into Story Mode
-3. If you noticed any problems with the game, refer below to restoring.
+3. If you noticed any problems with the game, refer below for restoring.
 
 ### Running the Restorer
 
@@ -77,9 +94,9 @@ DLC/
 
 #### Running the script
 
-1. Prepare your backup folder by placing your GTAV_BE.exe/GTA5_Enhanced.exe, and the BatllEye file with the rest of your dlcpacks, and rename the whole folder to ‘DLC’.
+1. Prepare your backup folder by placing your GTAV_BE.exe/GTA5_Enhanced_BE.exe, and the BatllEye folder with the rest of your dlcpacks, and rename the whole folder to ‘DLC’.
 2. Start the script, and select `2` in the main menu.
-3. Place your DLC folder in the your game’s directory, and press enter. (If the script fails to recognise you folder, it will cycle loop so you can try again)
+3. Place your DLC folder in the your game’s directory, and press enter. (If the script fails to recognise your folder, it will keep running so you can try again)
 4. After accepting, it will first drag BattlEye out of the folder, and the remaining files inside get place into the dlcpacks folder
 
 ## Disclaimers and future updates
