@@ -59,7 +59,6 @@
 
 <!-- TOC --><a name="total-removal"></a>
 ### Total Removal
-
 1. Select `1` in the main menu and press enter.
 2. Accept the warning, and it will start checking all of the required files.
 3. Once files have been checked out, you will get an option to choose if you want to do a dry-run, or delete everything.
@@ -68,17 +67,16 @@
 
 <!-- TOC --><a name="dry-run"></a>
 ### Dry-Run
-
 1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
 2. Start GTA V and see if you can get into Story Mode
-3. If you noticed any problems with the game, refer below.
+3. If you noticed any problems with the game, refer below to restoring.
 
 <!-- TOC --><a name="steps-restoring"></a>
 ## Steps - Restoring
 <!-- TOC --><a name="storing-a-backup-guide"></a>
 ### Storing a backup guide
-
-if you’re manually storing the DLC, structure your DLC folder like this:
+If you previously ran the Dry-Run, skip this step and head below to run the script
+If you’re manually storing the DLC, structure your DLC folder like this:
 
 ```
 - The required DLCs will be shown along with the BE.exe
