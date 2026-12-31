@@ -49,15 +49,15 @@
 3. If you noticed any problems with the game, 
 
 ## Steps - Restoring
-
+>Note: The Internet Archive backups are still uploading. I appreciate your patience!  
 ### Storing a backup guide
 
-if you’re manually storing the DLCPack, structure your DLC folder like this:
+if you’re manually storing the DLC, structure your DLC folder like this:
 
 ```
 - The required DLCs will be shown along with the BE.exe
 - [The rest of the DLCS] repressents the non-essential DLCs
-- [patchday] is the title updates to the game
+- [patches] is the title updates to the game
 
 DLC/
 ├── BE.exe (GTA5_BE.exe for Legacy, GTA5_Enhanced.exe for Enhanced)
@@ -72,7 +72,7 @@ DLC/
 ├── mppatchesng
 ├── mpspecialraces
 ├── mpstunt
-├── [patchday]
+├── [patches]
 └── [The rest of the DLCS]
 ```
 
