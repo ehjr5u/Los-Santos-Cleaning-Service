@@ -2,6 +2,9 @@
 
 “We’ll clean your house full of random and useless s\*\*t all for free!”\*
 
+> [!NOTE]
+> The Internet Archive backups are still uploading at this time. I appreciate your patience at this time
+
 ## Features:
 
 - **Cross-Compatibility** - All written in Python. That means that it’s compatible with Windows, and Linux (and maybe any OS that can run GTA V and has Python. No guarantee if it works or not).
@@ -49,7 +52,6 @@
 3. If you noticed any problems with the game, 
 
 ## Steps - Restoring
->Note: The Internet Archive backups are still uploading. I appreciate your patience!  
 ### Storing a backup guide
 
 if you’re manually storing the DLC, structure your DLC folder like this:
