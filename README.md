@@ -18,7 +18,7 @@
 
 - People who don’t like to play Online, or only use singleplayer
 - Save storage space as it contributes to most of GTA V’s install size
-- Running on Linux since BattlEye blocks Online it almost completely
+- Running on Linux since BattlEye blocks Online content almost completely
 
 ## Requirements:
 
