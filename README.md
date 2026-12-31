@@ -51,6 +51,8 @@ Debloat your GTA V instance by removing any DLCs that are not required for Story
 2. place LSCS.py inside your GTA V game folder (The script will check if it’s inside).
 3. through CMD or Terminal, type `python3 LSCS.py` , or click on the script file
 
+- After the script's finished, you may want to add ``-nobattleye -noBE`` with your launch options depending on where you bought GTA V
+
 ### Running the Debloater
 
 #### Total Removal
@@ -62,7 +64,7 @@ Debloat your GTA V instance by removing any DLCs that are not required for Story
 5. When the script has finished, you can return to the main menu by tying `menu`, or press enter to leave the script.
 
 #### Dry-Run
-1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
+1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder (Steam, Epic, Rockstar)
 2. Start GTA V and see if you can get into Story Mode
 3. If you noticed any problems with the game, refer below for restoring.
 
