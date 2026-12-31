@@ -35,7 +35,7 @@ Debloat your GTA V instance by removing any DLCs that are not required for Story
 
 ## Why?
 
-- People who don’t like to play Online, or only use singleplayer (such as modding)
+- Most people don't play Online due to personal preference, or only use singleplayer (such as modding)
 - Save storage space as it contributes to most of GTA V’s install size
 - BattlEye blocks Online content almost completely on Linux
 
