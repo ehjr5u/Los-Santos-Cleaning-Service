@@ -69,7 +69,8 @@ Debloat your GTA V instance by removing any DLCs that are not required for Story
 ### Running the Restorer
 
 #### Storing a backup guide
-If you previously ran the Dry-Run, skip this step and head below to run the script
+If you previously ran the Dry-Run, skip this step and head below to run the script.
+
 For the rest manually storing the DLC, structure your DLC folder like this:
 
 ```
