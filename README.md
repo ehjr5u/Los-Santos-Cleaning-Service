@@ -4,9 +4,9 @@
 > “We’ll clean your house full of random and useless s\*\*t all for free!”
 
 <!-- TOC start (generated with https://github.com/derlin/bitdowntoc) -->
-   * [Features:](#features)
+   * [Features](#features)
    * [Why?](#why)
-   * [Requirements:](#requirements)
+   * [Requirements](#requirements)
    * [Getting started](#getting-started)
    * [Steps - Debloating](#steps-debloating)
       + [Total Removal](#total-removal)
