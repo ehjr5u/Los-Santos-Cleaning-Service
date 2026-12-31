@@ -2,6 +2,8 @@
 
 > We’ll clean your house full of random and useless s\*\*t all for free!\*
 
+Debloat your GTA V instance by removing any DLCs that are not required for Story Mode
+
 <!-- toc -->
 
 - [Features](#features)
