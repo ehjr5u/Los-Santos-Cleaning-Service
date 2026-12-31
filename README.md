@@ -3,7 +3,7 @@
 > “We’ll clean your house full of random and useless s\*\*t all for free!”\*
 
 > [!NOTE]
-> The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience!
+> The Internet Archive backups are still uploading at this time. The script will operate fine without it, but I appreciate your patience.
 
 ## Features:
 
