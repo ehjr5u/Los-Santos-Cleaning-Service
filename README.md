@@ -41,11 +41,14 @@
 3. Once files have been checked out, you will get an option to choose if you want to do a dry-run, or delete everything.
 4. Type `REMOVE`, and the script will begin running.
 5. When the script has finished, you can return to the main menu by tying `menu`, or press enter to leave the script.
+
 #### Dry-Run
 1. Do the same thing on top, but type `safe`. This will create a folder called DLC, and it places all non-essential DLCs into that folder
 2. Start GTA V and see if you can get into Story Mode
 3. If you noticed any problems with the game, refer below to restoring.
+
 ### Running the Restorer
+
 #### Storing a backup guide
 If you previously ran the Dry-Run, skip this step and head below to run the script
 If you’re manually storing the DLC, structure your DLC folder like this:
