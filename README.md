@@ -16,9 +16,9 @@
 
 ## Why?
 
-- People who don’t like to play Online, or only use singleplayer
+- People who don’t like to play Online, or only use singleplayer (such as modding)
 - Save storage space as it contributes to most of GTA V’s install size
-- Running on Linux since BattlEye blocks Online content almost completely
+- BattlEye blocks Online content almost completely on Linux
 
 ## Requirements:
 
@@ -35,6 +35,7 @@
 ### Running the Debloater
 
 #### Total Removal
+
 1. Select `1` in the main menu and press enter.
 2. Accept the warning, and it will start checking all of the required files.
 3. Once files have been checked out, you will get an option to choose if you want to do a dry-run, or delete everything.
@@ -50,7 +51,7 @@
 
 #### Storing a backup guide
 If you previously ran the Dry-Run, skip this step and head below to run the script
-If you’re manually storing the DLC, structure your DLC folder like this:
+For the rest manually storing the DLC, structure your DLC folder like this:
 
 ```
 - The required DLCs will be shown along with the BE.exe
