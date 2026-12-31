@@ -91,7 +91,7 @@ The Los Santos Cleaning Service is not associated with Rockstar Games.
 
 This script is intended to be used for debloating/restoring GTA V. You are on your own if you intend to use this outside the game, or lose critical files from running it. Always backup your game instance if you're concerned about data loss
 
-I may have no plans to update this script When I post this as I don't want to spend all my time on fixing. If you have any issues and you want to fix it, you are welcome to fork my repository to modify or improve my script. Just remember to follow GPLv3 rules.
+I may have no plans to update this script When I post this as I don't want to spend all my time on fixing. If you have any issues and you want to fix them, you are welcome to fork my repository to modify or improve my script. Just remember to follow GPLv3 rules.
 
 ## Credits
 
